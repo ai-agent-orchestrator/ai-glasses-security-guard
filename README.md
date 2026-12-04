@@ -2,7 +2,11 @@
 
 ### Friend + Secretary + Everything
 
-![Meet Your 24/7 AI Agent — Friend + Secretary + Everything. AI glasses connect everyday experiences across commuting, work, home, and the park.](assets/meet-your-247-ai-agent.png)
+**Coming Soon — Your AI Glasses Agent, Built for Security.**
+
+[![Meet Your 24/7 AI Agent — Friend + Secretary + Everything. Animated teaser showing happy everyday use of AI glasses with a phone, followed by all five penguins together.](assets/ai-glasses-agent-teaser.gif)](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard/raw/refs/heads/main/assets/ai-glasses-agent-teaser.mp4)
+
+[▶ Watch the teaser · MP4](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard/raw/refs/heads/main/assets/ai-glasses-agent-teaser.mp4)
 
 ## AI’s Mass-Adoption Moment Is Here.
 
