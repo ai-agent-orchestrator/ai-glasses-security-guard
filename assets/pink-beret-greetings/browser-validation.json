@@ -1,0 +1,12 @@
+{
+  "two_versions": true,
+  "duration": 6.6,
+  "viewport_widths": [
+    1000,
+    390,
+    320
+  ],
+  "horizontal_overflow": false,
+  "reduced_motion": "pass",
+  "page_errors": []
+}

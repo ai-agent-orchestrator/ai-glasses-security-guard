@@ -1,0 +1,18 @@
+{
+  "v1": {
+    "decode": "pass",
+    "seconds": 6.6,
+    "bytes": 116375,
+    "voice_speed": 1.25,
+    "large_heart_seconds": 1.24,
+    "second_voice_seconds": 2.9
+  },
+  "v2": {
+    "decode": "pass",
+    "seconds": 6.6,
+    "bytes": 121768,
+    "voice_speed": 1.25,
+    "large_heart_seconds": 1.24,
+    "second_voice_seconds": 2.9
+  }
+}

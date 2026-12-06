@@ -8,6 +8,18 @@
 
 [▶ Watch the teaser · MP4](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard/raw/refs/heads/main/assets/ai-glasses-agent-teaser.mp4)
 
+## Pink Beret · Fast Love Greetings
+
+The selected pink-haired penguin gives a big pink heart in about **1.2 seconds**. Both greetings are **6.6 seconds**, with brisker movement and Korean voice playback at 1.25× speed.
+
+| v1 · 즐거운 하루 | v2 · 언제나 곁에 |
+| :---: | :---: |
+| [<img src="assets/pink-beret-greetings/penguin-pink-fast-v1.webp" width="240" alt="핑크 베레모 펭귄 v1 — 주인님 사랑합니다. 오늘도 즐거운 하루 되세요.">](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard/raw/refs/heads/main/assets/pink-beret-greetings/penguin-pink-fast-v1.mp4) | [<img src="assets/pink-beret-greetings/penguin-pink-fast-v2.webp" width="240" alt="핑크 베레모 펭귄 v2 — 주인님 사랑합니다. 저는 항상 주인님 곁에 함께합니다.">](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard/raw/refs/heads/main/assets/pink-beret-greetings/penguin-pink-fast-v2.mp4) |
+| 주인님, 사랑합니다.<br>오늘도 즐거운 하루 되세요. | 주인님, 사랑합니다.<br>저는 항상 주인님 곁에 함께합니다. |
+| [▶ MP4 + Korean voice](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard/raw/refs/heads/main/assets/pink-beret-greetings/penguin-pink-fast-v1.mp4) | [▶ MP4 + Korean voice](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard/raw/refs/heads/main/assets/pink-beret-greetings/penguin-pink-fast-v2.mp4) |
+
+[Download both versions · ZIP](assets/pink-beret-greetings.zip) · [Asset guide](assets/pink-beret-greetings/README.md) · [Offline preview · download and open locally](assets/pink-beret-greetings/index.html)
+
 ## Little Guardians · Character Animations
 
 The original crowned pixel penguin, its flower-adorned heart-gift companion, Golden Lumi, and two endings adapted from the existing Karmic Resonance scenes. The penguin retains its distinctive pixel design; the balloon-style alternative is excluded.

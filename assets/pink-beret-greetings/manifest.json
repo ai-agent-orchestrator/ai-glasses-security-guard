@@ -1,0 +1,58 @@
+{
+  "browser-validation.json": {
+    "bytes": 181,
+    "sha256": "b2972b661b9d27d39fd72fe3c3c057ae3f4d41415500ae58a0d0e45885264de7"
+  },
+  "index.html": {
+    "bytes": 2026,
+    "sha256": "8004b87eca73cbb1bfe81cebcfe49ff69bf6f99a680a3e64beb0174d7c4f562b"
+  },
+  "media-validation.json": {
+    "bytes": 355,
+    "sha256": "9f8b96c84d0416f8551342e2558c02dc9a83c6c2f9985b3ff8c4bc21808b0703"
+  },
+  "penguin-pink-fast-v1.mp4": {
+    "bytes": 116375,
+    "sha256": "df4497e9673d1cf48cd5b8581a31fbca2684d2537a5f6e6b365138c0acec5fbc"
+  },
+  "penguin-pink-fast-v1.png": {
+    "bytes": 112092,
+    "sha256": "b8ad1c029d60c8ecc238787a2a6d5cc7040ba02d2d9b43eae67de7a697d0f85c"
+  },
+  "penguin-pink-fast-v1.svg": {
+    "bytes": 403235,
+    "sha256": "206eaa938857daef621be3eded9e57b5f9d86cea4614485d8feae1e7fb28d1a5"
+  },
+  "penguin-pink-fast-v1.webp": {
+    "bytes": 220150,
+    "sha256": "e7507f10866c1cd805142cf7c7c38da325ddc5b607e4e3275f9b6c6bab6ebda9"
+  },
+  "penguin-pink-fast-v2.mp4": {
+    "bytes": 121768,
+    "sha256": "a91c7c048e0304742de464b9b8bf7307402f0e585f61f43ec4e067c502637631"
+  },
+  "penguin-pink-fast-v2.png": {
+    "bytes": 113090,
+    "sha256": "e5fac4d94f959a138c91a9238d9f2f60c0bf037ae31d1322eda2fa2a8a271e4b"
+  },
+  "penguin-pink-fast-v2.svg": {
+    "bytes": 403245,
+    "sha256": "bc91058404f15fbb99263d3233892e6c3d010125c899aa3ccc239cbe1178eac1"
+  },
+  "penguin-pink-fast-v2.webp": {
+    "bytes": 224382,
+    "sha256": "4cc7bdeb655d2120eb5fe49a3d818e1de1482bb8f76a7563606a89e673ca04e1"
+  },
+  "preview.png": {
+    "bytes": 123030,
+    "sha256": "a0b1a52f2990b0ebdccb9f29b62d059ae074e94666923c64411b13aee6cdb4b9"
+  },
+  "PROMPT.txt": {
+    "bytes": 1984,
+    "sha256": "e52b5546add61d1af0126177f8ba4b576dc5abdc8db89c6602395d2b46e68aa1"
+  },
+  "README.md": {
+    "bytes": 1015,
+    "sha256": "86f0a29aa2498ba5afcbc8684f6a55bbcebab2c420bb4f84ef02c6bc9be89514"
+  }
+}
