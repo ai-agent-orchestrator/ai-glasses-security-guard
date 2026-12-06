@@ -8,6 +8,25 @@
 
 [▶ Watch the teaser · MP4](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard/raw/refs/heads/main/assets/ai-glasses-agent-teaser.mp4)
 
+## Little Guardians · Character Animations
+
+The original crowned pixel penguin, Golden Lumi, and two endings adapted from the existing Karmic Resonance scenes. The penguin retains its distinctive pixel design; the balloon-style alternative is excluded.
+
+[Download the complete character pack · ZIP](assets/little-guardians-final.zip) · [Asset guide](assets/little-guardians/README.md) · [Offline interactive preview · download and open locally](assets/little-guardians/index.html)
+
+| Version | Message / scene | Assets |
+| --- | --- | --- |
+| Original penguin · Kendo | Advance, turn, downward strike, forward thrust. “May the Force be with you.” | [MP4 + English voice](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard/raw/refs/heads/main/assets/little-guardians/penguin-original-kendo-voice.mp4) · [Animated SVG](assets/little-guardians/penguin-original-kendo.svg) |
+| Respectful greeting · v1 | “어르신, 안녕하세요. 식사는 하셨어요?” — hands composed and a polite bow. | [MP4 + Korean voice](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard/raw/refs/heads/main/assets/little-guardians/penguin-elder-greeting-voice.mp4) · [Animated SVG](assets/little-guardians/penguin-elder-greeting.svg) |
+| **대표님께 인사 · v2** | **“대표님, 안녕하세요. 오늘은 무슨 일을 도와드릴까요?”** Same bow and character; captions changed only. | [**MP4 · silent**](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard/raw/refs/heads/main/assets/little-guardians/penguin-director-greeting-v2.mp4) · [Animated SVG](assets/little-guardians/penguin-director-greeting-v2.svg) · [Animated WebP](assets/little-guardians/penguin-director-greeting-v2.webp) |
+| Golden Lumi | “오늘도 좋은 하루 되세요.” / “화이팅!” | [MP4 + Korean voice](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard/raw/refs/heads/main/assets/little-guardians/lumi-golden-greetings.mp4) · [Lightweight SVG](assets/little-guardians/lumi-golden-lite.svg) |
+| Star · Ending 1 | Existing Star excerpt → “Lights will guide u home.” | [MP4](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard/raw/refs/heads/main/assets/little-guardians/star-excerpt.mp4) |
+| Unfolding · Ending 2 | “Your story is still unfolding.” → “Light will guide you home.” | [MP4](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard/raw/refs/heads/main/assets/little-guardians/story-unfolding.mp4) |
+
+[![대표님께 인사 v2 — 대표님, 안녕하세요. 오늘은 무슨 일을 도와드릴까요?](assets/little-guardians/penguin-director-greeting-v2.png)](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard/raw/refs/heads/main/assets/little-guardians/penguin-director-greeting-v2.mp4)
+
+The penguin MP4 files are approximately 110–153 KiB. The pixel artwork is preserved in the SVG files, so those are larger than Lumi's approximately 3 KB vector SVG. Device performance on physical AI glasses has not yet been measured. All captions appear below the character, with no shield or speech bubbles.
+
 ## AI’s Mass-Adoption Moment Is Here.
 
 As Korea prepares to launch a nationwide, government-backed AI-for-All initiative, AI is moving from early adopters into everyday life.

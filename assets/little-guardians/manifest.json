@@ -1,0 +1,158 @@
+{
+  "index.html": {
+    "bytes": 1401464,
+    "sha256": "951182f9915e62907010d6097ed8c581c8bd7496622fdb20d3ff502a05850b14"
+  },
+  "README.md": {
+    "bytes": 2736,
+    "sha256": "fb2bcbd9071787e6d5651435ac7d99216c0aa32a60bcf67a299cd06d5c3edbb9"
+  },
+  "PROMPTS.txt": {
+    "bytes": 5602,
+    "sha256": "2f1b4c8f25dd163f724a9a75a511865ba2e8cd697268ad815d22e0728b5e1d51"
+  },
+  "preview-desktop.png": {
+    "bytes": 908718,
+    "sha256": "3fe6face16bf5ad77ed768dc518cf2ef0ec6a40bf4c48efc65cecd294c14ad10"
+  },
+  "penguin-original-kendo.svg": {
+    "bytes": 389347,
+    "sha256": "24cb476073d8589ba44ff838b0078a99519b823b8e722485a95e47e8a2a662b1",
+    "gzip_bytes": 290803
+  },
+  "penguin-original-kendo.png": {
+    "bytes": 85635,
+    "sha256": "d413decb2a04312b5177980df341d4d114e1b268f9fb20911407196e12afa6d7"
+  },
+  "penguin-original-kendo.webp": {
+    "bytes": 879936,
+    "sha256": "19799fe87f8addca5b9e6b1216a5f1e0e8a9ea4d0cb53f3c78ce554c723ba8df"
+  },
+  "penguin-original-kendo-voice.mp4": {
+    "bytes": 157099,
+    "sha256": "1c414ebe88f8e5e6a2a3325ff90388a145bf0292e750ed055572ed9953b5b5fe"
+  },
+  "penguin-elder-greeting.svg": {
+    "bytes": 297137,
+    "sha256": "a4f1ec9952f26a02457490f5a8aee1ceb9dc116d9654a4abeeaad12681cdb662",
+    "gzip_bytes": 220925
+  },
+  "penguin-elder-greeting.png": {
+    "bytes": 74650,
+    "sha256": "6c7257d9bf348f3f76edaba9a18223e38b9750ceb0378c68f1211541503a046c"
+  },
+  "penguin-elder-bow.png": {
+    "bytes": 73918,
+    "sha256": "97c926d5bb281abd086934c6cf2b00a1f041c60086d6fecd26b44244269ee36c"
+  },
+  "penguin-elder-greeting.webp": {
+    "bytes": 377660,
+    "sha256": "994e19b2445d42928421d8d0c9831c3bf1d5fe765acf47735bc37f8298ea7976"
+  },
+  "penguin-elder-greeting-voice.mp4": {
+    "bytes": 135398,
+    "sha256": "940361962b9d2c3f000a9736784343e2106332f70da8351cb1d2ef55dcf12fc2"
+  },
+  "penguin-elder-hello.wav": {
+    "bytes": 138498,
+    "sha256": "7023271f4993ff734d68a13812958f5a1ae7a964ba6e6fe0119d2779c448f10d"
+  },
+  "penguin-elder-hello.webm": {
+    "bytes": 6916,
+    "sha256": "2ddd711f803e4bef1068fb09aad34dc635cb8d401c5583abf99a9a8d34620913"
+  },
+  "penguin-elder-meal.wav": {
+    "bytes": 107770,
+    "sha256": "c53046d18e18c2914cfab00f6ffad21c1e2d154e70bde3532fa7f6d3b2056797"
+  },
+  "penguin-elder-meal.webm": {
+    "bytes": 5645,
+    "sha256": "0acf819b1a0f1d690257513938c77b03880c4f40dd52e56662e15c3ffa79f9eb"
+  },
+  "penguin-director-greeting-v2.svg": {
+    "bytes": 297398,
+    "sha256": "387913596e3ab278c98e9d1588b27675bc6a3aa3083d9cf836bf4bece4d17a0f",
+    "gzip_bytes": 221015
+  },
+  "penguin-director-greeting-v2.png": {
+    "bytes": 75595,
+    "sha256": "ce05bd1658b6af2b6f5fc9b508619ab17cff8ea92b296ab7cdfb8392e10e0468"
+  },
+  "penguin-director-bow-v2.png": {
+    "bytes": 73797,
+    "sha256": "5da1e4dac4fb5a960b4e724367f32847a2b1eb3495cfdd5ded5285b98de0c89c"
+  },
+  "penguin-director-greeting-v2.webp": {
+    "bytes": 387532,
+    "sha256": "1f43d691845a8bba18a8bab662d308e7717bd39746711e163c903328871ed38e"
+  },
+  "penguin-director-greeting-v2.mp4": {
+    "bytes": 112506,
+    "sha256": "6eb540018a079aa5dd006da06d3cbd28e8b4979bf22f09ce21018265c121959d"
+  },
+  "lumi-golden-lite.svg": {
+    "bytes": 3124,
+    "sha256": "6b450a78da491d5f03df5a1a1a5610bbf5f4c7e181ec0debb4c153c3aa4bdb49",
+    "gzip_bytes": 1306
+  },
+  "lumi-golden-lite.png": {
+    "bytes": 34576,
+    "sha256": "087bb967eca11497bb9cdcaf1639e43b68015f21e22191121463c5bea5ed4254"
+  },
+  "lumi-golden-lite.webp": {
+    "bytes": 557624,
+    "sha256": "dba8595cee9b9c437cbb1b9460f681b2ff1833c4e688f41d398325f28ab54aaf"
+  },
+  "lumi-golden-greetings.mp4": {
+    "bytes": 73128,
+    "sha256": "1145c00dd108b873715a55754a9121f1e72c003cfd5470d091b9318eeb1a9da5"
+  },
+  "star-excerpt-lite.html": {
+    "bytes": 9067,
+    "sha256": "850640b9212cbb723d2eb26588d6c9f5bb14ac8e4523276669baea8b2c86eec5"
+  },
+  "star-excerpt-lite.png": {
+    "bytes": 91794,
+    "sha256": "cadc0c6c271ebb10146fcb18a91a0eea7611505ab16d7eac03601d3f5084b32d"
+  },
+  "star-excerpt.mp4": {
+    "bytes": 37192,
+    "sha256": "1546df18448121df1276290826314457705a9088503af873dce70d62128314b8"
+  },
+  "story-unfolding-lite.html": {
+    "bytes": 9050,
+    "sha256": "67bfd13cad62308e7d702fc467c63350de333ffd6f516bd5ac6113fa60c18467"
+  },
+  "story-unfolding-lite.png": {
+    "bytes": 74836,
+    "sha256": "1550526ff21c1296b52998a240bbcd0d052f49a745bc4990771970532f22b725"
+  },
+  "story-unfolding.mp4": {
+    "bytes": 40392,
+    "sha256": "60c81e30e1dc7d5f46562a07ce9abd2a07bf0df4557f5d8dc105f972b2821e4e"
+  },
+  "may-the-force-be-with-you.wav": {
+    "bytes": 103646,
+    "sha256": "72b326a97e96d9a0543a39bf0ea0ff69ae73ebf485dd3ff936eba4c23aca1983"
+  },
+  "may-the-force-be-with-you.webm": {
+    "bytes": 5372,
+    "sha256": "5cd9d583d157d9afe51b506af90bb5d53f8b512c60d8c2931186fed7798bf44f"
+  },
+  "lumi-good-day.wav": {
+    "bytes": 108492,
+    "sha256": "2ad011d4ee4b311ce50c727dcd7d254ab41d260e439361ba276bf74c9f8b96b9"
+  },
+  "lumi-good-day.webm": {
+    "bytes": 5736,
+    "sha256": "5e0e593c0a4f5d8698c5f4f74ac69b5bc4893e9cdad7009266880ec3603cc8d3"
+  },
+  "lumi-cheer.wav": {
+    "bytes": 65948,
+    "sha256": "72d10bdb9f0db724d09489a8b6509a11ad72b77a992215ca25c259c6002a4695"
+  },
+  "lumi-cheer.webm": {
+    "bytes": 3314,
+    "sha256": "8ec312fb8115e379a290ae1b18c52e616ffdf58c16f365742968841a98c5ccf4"
+  }
+}

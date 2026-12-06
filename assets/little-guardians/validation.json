@@ -1,0 +1,98 @@
+{
+  "browser": {
+    "cards": 6,
+    "director_v2_same_artwork": "pass",
+    "director_v2_captions": "pass",
+    "approved_kendo_voice": "pass",
+    "elder_greeting_two_voices": "pass",
+    "meal_question_voice": "pass",
+    "lumi_two_voices": "pass",
+    "viewport_widths": [
+      1180,
+      390,
+      320
+    ],
+    "horizontal_overflow": false,
+    "reduced_motion": "pass",
+    "rejected_penguin_removed": true,
+    "page_errors": []
+  },
+  "media": {
+    "penguin-original-kendo.webp": {
+      "bytes": 879936,
+      "frames": 120,
+      "size": [
+        160,
+        204
+      ]
+    },
+    "lumi-golden-lite.webp": {
+      "bytes": 557624,
+      "frames": 72,
+      "size": [
+        192,
+        210
+      ]
+    },
+    "penguin-original-kendo-voice.mp4": {
+      "bytes": 157099,
+      "seconds": 10.3,
+      "size": [
+        320,
+        408
+      ],
+      "voices": [
+        "may-the-force-be-with-you"
+      ],
+      "interpolated_24fps": true
+    },
+    "lumi-golden-greetings.mp4": {
+      "bytes": 73128,
+      "seconds": 6.3,
+      "size": [
+        256,
+        280
+      ],
+      "voices": [
+        "lumi-good-day",
+        "lumi-cheer"
+      ],
+      "interpolated_24fps": false
+    },
+    "star-excerpt.mp4": {
+      "bytes": 37192,
+      "seconds": 7,
+      "size": [
+        480,
+        270
+      ],
+      "voices": [],
+      "interpolated_24fps": false
+    },
+    "story-unfolding.mp4": {
+      "bytes": 40392,
+      "seconds": 7,
+      "size": [
+        480,
+        270
+      ],
+      "voices": [],
+      "interpolated_24fps": false
+    },
+    "penguin-elder-greeting-voice.mp4": {
+      "decode": "pass",
+      "bytes": 135398,
+      "duration_seconds": 10.3,
+      "audio": "Korean elder greeting and meal question"
+    },
+    "penguin-director-greeting-v2.mp4": {
+      "decode": "pass",
+      "bytes": 112506,
+      "audio": "none; text-only variant",
+      "same_pose_atlas_as": "penguin-elder-greeting.svg"
+    }
+  },
+  "package_links": "all present",
+  "svg_xml": "valid",
+  "physical_glasses_hardware": "not tested"
+}
