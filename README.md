@@ -29,8 +29,6 @@ The selected pink-haired penguin gives a big pink heart in about **1.2 seconds**
 | 주인님, 사랑합니다.<br>오늘도 즐거운 하루 되세요. | 주인님, 사랑합니다.<br>저는 항상 주인님 곁에 함께합니다. |
 | [▶ MP4 + Korean voice](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard/raw/refs/heads/main/assets/pink-beret-greetings/penguin-pink-fast-v1.mp4) | [▶ MP4 + Korean voice](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard/raw/refs/heads/main/assets/pink-beret-greetings/penguin-pink-fast-v2.mp4) |
 
-[Download both versions · ZIP](assets/pink-beret-greetings.zip) · [Asset guide](assets/pink-beret-greetings/README.md) · [Offline preview · download and open locally](assets/pink-beret-greetings/index.html)
-
 ### All Character Assets
 
 | Version | Message / scene | Assets |
