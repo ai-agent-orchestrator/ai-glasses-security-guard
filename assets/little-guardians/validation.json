@@ -1,21 +1,15 @@
 {
   "browser": {
-    "cards": 7,
-    "heart_two_voices": "pass",
-    "director_v2_same_artwork": "pass",
-    "director_v2_captions": "pass",
-    "approved_kendo_voice": "pass",
-    "elder_greeting_two_voices": "pass",
-    "meal_question_voice": "pass",
-    "lumi_two_voices": "pass",
+    "cards": 8,
+    "selected_female_design": "pink beret only",
+    "brown_option_present": false,
+    "pink_versions": 2,
     "viewport_widths": [
       1180,
       390,
       320
     ],
     "horizontal_overflow": false,
-    "reduced_motion": "pass",
-    "rejected_penguin_removed": true,
     "page_errors": []
   },
   "media": {
@@ -92,11 +86,33 @@
       "audio": "none; text-only variant",
       "same_pose_atlas_as": "penguin-elder-greeting.svg"
     },
-    "penguin-heart-greeting-voice.mp4": {
+    "penguin-pinkheart-greeting-voice.mp4": {
       "decode": "pass",
-      "bytes": 158843,
+      "bytes": 152211,
       "duration_seconds": 10.3,
       "audio": "Korean love message and good-day wish"
+    },
+    "penguin-pinkheart-greeting-v2-voice.mp4": {
+      "decode": "pass",
+      "bytes": 160437,
+      "duration_seconds": 10.3,
+      "audio": "Korean love message and always-by-your-side promise"
+    },
+    "penguin-pink-fast-v1.mp4": {
+      "decode": "pass",
+      "seconds": 6.6,
+      "bytes": 116375,
+      "voice_speed": 1.25,
+      "large_heart_seconds": 1.24,
+      "second_voice_seconds": 2.9
+    },
+    "penguin-pink-fast-v2.mp4": {
+      "decode": "pass",
+      "seconds": 6.6,
+      "bytes": 121768,
+      "voice_speed": 1.25,
+      "large_heart_seconds": 1.24,
+      "second_voice_seconds": 2.9
     }
   },
   "package_links": "all present",
