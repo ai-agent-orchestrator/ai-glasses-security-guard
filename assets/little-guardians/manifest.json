@@ -1,19 +1,19 @@
 {
   "index.html": {
-    "bytes": 1401464,
-    "sha256": "951182f9915e62907010d6097ed8c581c8bd7496622fdb20d3ff502a05850b14"
+    "bytes": 2113986,
+    "sha256": "b63a1d8c65cb1df9ba055c1e5b691b5df3f3b43599a224353449fbcaa10ecea5"
   },
   "README.md": {
-    "bytes": 2736,
-    "sha256": "fb2bcbd9071787e6d5651435ac7d99216c0aa32a60bcf67a299cd06d5c3edbb9"
+    "bytes": 3220,
+    "sha256": "ac23b1142fee223178949365f237dfbaf5228d91bfc0887660202945d9eef3e1"
   },
   "PROMPTS.txt": {
-    "bytes": 5602,
-    "sha256": "2f1b4c8f25dd163f724a9a75a511865ba2e8cd697268ad815d22e0728b5e1d51"
+    "bytes": 11110,
+    "sha256": "6e5a4b51f739a63c1214c66b7b5e25e5e420e6dc8d827b7890a673d3175a408b"
   },
   "preview-desktop.png": {
-    "bytes": 908718,
-    "sha256": "3fe6face16bf5ad77ed768dc518cf2ef0ec6a40bf4c48efc65cecd294c14ad10"
+    "bytes": 898213,
+    "sha256": "4c4cbd1bc48165427d69125308e6625a8c8f0758acd31e318e66abcb7aa3112d"
   },
   "penguin-original-kendo.svg": {
     "bytes": 389347,
@@ -89,6 +89,43 @@
   "penguin-director-greeting-v2.mp4": {
     "bytes": 112506,
     "sha256": "6eb540018a079aa5dd006da06d3cbd28e8b4979bf22f09ce21018265c121959d"
+  },
+  "penguin-heart-greeting.svg": {
+    "bytes": 347533,
+    "sha256": "f2cc6e670688944b27bc0bcdecc39a8fa1edade284d9fc5070b5754e9de07138",
+    "gzip_bytes": 259514
+  },
+  "penguin-heart-greeting.png": {
+    "bytes": 106396,
+    "sha256": "a51ced85740207da27e95d80b9f55411e0c00a04306bfd622a95d54b12279712"
+  },
+  "penguin-heart-offer.png": {
+    "bytes": 107181,
+    "sha256": "a23a7e10af7cc526b3d2460a809f5ce1222f63c6a550df661941678025b09643"
+  },
+  "penguin-heart-greeting.webp": {
+    "bytes": 406716,
+    "sha256": "4fd24e3546678fed68b35942b58dac226f11113eff6df7b2cfd8cbe47c843964"
+  },
+  "penguin-heart-greeting-voice.mp4": {
+    "bytes": 158843,
+    "sha256": "5fa60caa168b3e52be660a1ea8a76cf4ad0da79c332db74b05571ddefc1b1ebd"
+  },
+  "penguin-heart-love.wav": {
+    "bytes": 140532,
+    "sha256": "7a561810c6fee1bf51f6b2fac02dc709b0e3dcda564ba67ad22ddeba176836fd"
+  },
+  "penguin-heart-love.webm": {
+    "bytes": 7213,
+    "sha256": "77678666b9d394b311ad0b7e47b1056d309db5c72f058b84d0f0a0644e00d6f3"
+  },
+  "penguin-heart-day.wav": {
+    "bytes": 132182,
+    "sha256": "a1d1d72383debb9a5b579cb11111c4cfb1423e68aa27cf7a39ac1bf4e9c4c31c"
+  },
+  "penguin-heart-day.webm": {
+    "bytes": 7039,
+    "sha256": "38f426a00014f6fe2c481f176b37e08559884e2ae7ab15e960aebd34886de6d0"
   },
   "lumi-golden-lite.svg": {
     "bytes": 3124,

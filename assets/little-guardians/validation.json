@@ -1,6 +1,7 @@
 {
   "browser": {
-    "cards": 6,
+    "cards": 7,
+    "heart_two_voices": "pass",
     "director_v2_same_artwork": "pass",
     "director_v2_captions": "pass",
     "approved_kendo_voice": "pass",
@@ -90,6 +91,12 @@
       "bytes": 112506,
       "audio": "none; text-only variant",
       "same_pose_atlas_as": "penguin-elder-greeting.svg"
+    },
+    "penguin-heart-greeting-voice.mp4": {
+      "decode": "pass",
+      "bytes": 158843,
+      "duration_seconds": 10.3,
+      "audio": "Korean love message and good-day wish"
     }
   },
   "package_links": "all present",
