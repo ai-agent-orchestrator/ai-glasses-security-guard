@@ -8,17 +8,6 @@
 
 ## Personal Research RAG Assistant
 
-Organize first-pass market research summaries from Google Drive into cited briefs and focused follow-up searches.
-
-| Stage | What the agent does |
-| --- | --- |
-| First-pass research | Index Google Drive summaries from one or two 30–40-page market studies per week. |
-| Cited briefs | Use [second-brain](https://github.com/ArtJack/second-brain) to retrieve evidence, compare findings across reports, and link back to sources. |
-| Follow-up research | Surface evidence gaps, conflicting figures, and targeted queries for a second Google search. |
-| Glasses and AWS | In a later phase, answer by voice and index user-saved photos or audio from private S3 storage. |
-
-[개인 리서치 RAG 에이전트 설계](PERSONAL_RESEARCH_RAG.md)
-
 ## Little Guardians · Character Animations
 
 The original crowned pixel penguin, the selected pink-beret companion, Golden Lumi, and two endings adapted from the existing Karmic Resonance scenes. The penguin retains its distinctive pixel design; the balloon-style alternative is excluded.
