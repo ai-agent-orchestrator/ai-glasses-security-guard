@@ -6,8 +6,6 @@
 
 ![Meet Your 24/7 AI Agent — Friend + Secretary + Everything. Animated teaser showing happy everyday use of AI glasses with a phone, followed by all five penguins together.](assets/ai-glasses-agent-teaser.gif)
 
-**[📄 펭귄 코치 — 파이널 프로젝트 소개 (검수용 1장)](https://claude.ai/artifact/5JMuhz8LDNL8UcJhL52DPa)**
-
 ## Personal Research RAG Assistant
 
 ## Little Guardians · Character Animations
