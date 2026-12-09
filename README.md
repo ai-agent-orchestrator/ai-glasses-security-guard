@@ -17,10 +17,6 @@
 
 ## Personal Research RAG Assistant
 
-Turns first-pass market research summaries stored in Google Drive into briefs with source links. It compares findings across reports, flags gaps and conflicting figures, and suggests targeted follow-up searches.
-
-Google Drive에 저장된 시장조사 1차 요약본으로 출처 링크가 포함된 브리프를 작성합니다. 보고서 간 결과를 비교하고, 근거가 부족하거나 수치가 서로 다른 항목을 표시해 후속 검색어를 제안합니다.
-
 ## Little Guardians · Character Animations
 
 The original crowned pixel penguin, the selected pink-beret companion, Golden Lumi, and two endings adapted from the existing Karmic Resonance scenes. The penguin retains its distinctive pixel design; the balloon-style alternative is excluded.
