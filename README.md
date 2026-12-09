@@ -6,7 +6,20 @@
 
 ![Meet Your 24/7 AI Agent — Friend + Secretary + Everything. Animated teaser showing happy everyday use of AI glasses with a phone, followed by all five penguins together.](assets/ai-glasses-agent-teaser.gif)
 
+## 2. Core Stack & Role
+
+| Layer | Stack | Role (EN) | 역할 (KO) |
+| :--- | :--- | :--- | :--- |
+| **Client** | `React 18` · `Kotlin` | **Web:** Knowledge graph visualization and approval console.<br>**Android / Glasses:** On-device capture and voice alert bridge. | **웹:** 지식 그래프 시각화 및 승인 콘솔.<br>**Android / 글래스:** 온디바이스 캡처 및 음성 경고 브릿지. |
+| **Core Backend** | `Spring Boot 3.x` | Security gateway, access control, and business ledger management. | 보안 게이트웨이, 접근 제어, 비즈니스 원장 관리. |
+| **AI Orchestrator** | `Python` · `FastAPI` · `LangGraph` | Three-stage token compression, parallel hybrid retrieval, evidence self-checks using `doc_id`, and approval control. | 3단계 토큰 압축 필터, 병렬 하이브리드 조회, `doc_id` 기반 근거 자가 검수 및 승인 제어. |
+| **Hybrid DB** | `PostgreSQL` · `Chroma` · `Neo4j` | One-way synchronization with delete-and-reinsert operations keyed by `doc_id` to prevent data drift and reduce hallucinations caused by stale evidence. | `doc_id`를 마스터 키로 삼아 삭제 후 재삽입하는 단방향 동기화로 데이터 불일치를 방지하고, 오래된 근거로 인한 환각을 줄입니다. |
+
 ## Personal Research RAG Assistant
+
+Turns first-pass market research summaries stored in Google Drive into briefs with source links. It compares findings across reports, flags gaps and conflicting figures, and suggests targeted follow-up searches.
+
+Google Drive에 저장된 시장조사 1차 요약본으로 출처 링크가 포함된 브리프를 작성합니다. 보고서 간 결과를 비교하고, 근거가 부족하거나 수치가 서로 다른 항목을 표시해 후속 검색어를 제안합니다.
 
 ## Little Guardians · Character Animations
 
