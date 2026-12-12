@@ -11,7 +11,7 @@
 Penguin Coach is an AI glasses agent, not just a pair of glasses. It runs on the 35g W610 frame and your phone.
 
 - **Everyday life first:** 20+ everyday-life features, such as bill sorting, scam call alerts and stop alerts.
-- **Your choice of AI:** connect Gemini, Claude or OpenAI (planned).
+- **Your choice of AI:** connect Gemini, Claude or OpenAI from the first release.
 - **Light and on demand:** 35g glasses that wake for a second at key moments, then rest. Heavy AI runs on the phone and server, keeping heat and battery drain low.
 - **Priced for everyone:** glasses about ₩50K (about ₩60K / $41 shipped) and the app is free for now. That is about 1/8 to 1/10 of Big Tech starting prices (Samsung from ₩650K, Ray-Ban Meta Gen 2 from ₩690K). Pro features are planned as a paid tier.
 
