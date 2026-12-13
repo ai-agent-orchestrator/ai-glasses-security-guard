@@ -6,32 +6,64 @@
 
 ![Meet Your 24/7 AI Agent — Friend + Secretary + Everything. Animated teaser showing happy everyday use of AI glasses with a phone, followed by all five penguins together.](assets/ai-glasses-agent-teaser.gif)
 
-## Penguin Coach + W610 · Your AI Glasses Agent
+[한국어 전체 슬라이드](docs/penguin-coach-deck/ko.md) · [English full deck](docs/penguin-coach-deck/en.md)
 
-Penguin Coach is an AI glasses agent, not just a pair of glasses. It runs on the 35g W610 frame and your phone.
+[![1. Penguin Coach](docs/penguin-coach-deck/en/01.webp)](docs/penguin-coach-deck/en/01.webp)
 
-- **Everyday life first:** 20+ everyday-life features, such as bill sorting, scam call alerts and stop alerts.
-- **Your choice of AI:** connect Gemini, Claude, OpenAI or Google Search AI from the first release.
-- **Light and on demand:** 35g glasses that wake for a second at key moments, then rest. Heavy AI runs on the phone and server, keeping heat and battery drain low.
-- **Priced for everyone:** glasses about ₩50K (about ₩60K / $41 shipped) and the app is free for now. That is about 1/8 to 1/10 of Big Tech starting prices (Samsung from ₩650K, Ray-Ban Meta Gen 2 from ₩690K). Pro features are planned as a paid tier.
+[![2. Market environment](docs/penguin-coach-deck/en/02.webp)](docs/penguin-coach-deck/en/02.webp)
 
-### Competitor Analysis Deck (December 2026)
+[![3. AI-native development process](docs/penguin-coach-deck/en/03.webp)](docs/penguin-coach-deck/en/03.webp)
 
-![Slide 1. Competitor analysis: price, weight and key features](docs/slides/slide-1.png)
+[![4. Three domains](docs/penguin-coach-deck/en/04.webp)](docs/penguin-coach-deck/en/04.webp)
 
-![Slide 2. Price and weight: display glasses cost over ₩1M and weigh the most](docs/slides/slide-2.png)
+[![5. On-demand split computing](docs/penguin-coach-deck/en/05.webp)](docs/penguin-coach-deck/en/05.webp)
 
-![Slide 3. Hardware spec: all three pair a low-power chip with a smartphone](docs/slides/slide-3.png)
+[![6. Why Penguin Coach](docs/penguin-coach-deck/en/06.webp)](docs/penguin-coach-deck/en/06.webp)
 
-![Slide 4. Split computing: glasses see and hear, the phone and server think](docs/slides/slide-4.png)
+[![7. AI glasses comparison](docs/penguin-coach-deck/en/07.webp)](docs/penguin-coach-deck/en/07.webp)
 
-![Slide 5. Heat and battery: barely warm day to day](docs/slides/slide-5.png)
+[![8. Price and weight](docs/penguin-coach-deck/en/08.webp)](docs/penguin-coach-deck/en/08.webp)
 
-![Slide 6. Heat: Samsung and Meta handle heat differently](docs/slides/slide-6.png)
+[![9. Hardware specifications](docs/penguin-coach-deck/en/09.webp)](docs/penguin-coach-deck/en/09.webp)
 
-![Slide 7. On-demand UX: it steps in for a second at key moments, then rests](docs/slides/slide-7.png)
+[![10. Split computing](docs/penguin-coach-deck/en/10.webp)](docs/penguin-coach-deck/en/10.webp)
 
-![Slide 8. Why Penguin Coach: same AI level, we win on daily features and price](docs/slides/slide-8.png)
+[![11. Heat and battery](docs/penguin-coach-deck/en/11.webp)](docs/penguin-coach-deck/en/11.webp)
+
+[![12. Samsung and Meta thermal design](docs/penguin-coach-deck/en/12.webp)](docs/penguin-coach-deck/en/12.webp)
+
+[![13. Glasses and phone roles](docs/penguin-coach-deck/en/13.webp)](docs/penguin-coach-deck/en/13.webp)
+
+<details>
+<summary>한국어 슬라이드 13장 펼치기</summary>
+
+[![1. 펭귄코치](docs/penguin-coach-deck/ko/01.webp)](docs/penguin-coach-deck/ko/01.webp)
+
+[![2. 시장 환경](docs/penguin-coach-deck/ko/02.webp)](docs/penguin-coach-deck/ko/02.webp)
+
+[![3. AI 네이티브 프로세스](docs/penguin-coach-deck/ko/03.webp)](docs/penguin-coach-deck/ko/03.webp)
+
+[![4. 세 가지 적용 분야](docs/penguin-coach-deck/ko/04.webp)](docs/penguin-coach-deck/ko/04.webp)
+
+[![5. 온디맨드 스플릿 컴퓨팅](docs/penguin-coach-deck/ko/05.webp)](docs/penguin-coach-deck/ko/05.webp)
+
+[![6. 펭귄코치의 차별점](docs/penguin-coach-deck/ko/06.webp)](docs/penguin-coach-deck/ko/06.webp)
+
+[![7. AI 안경 경쟁사 비교](docs/penguin-coach-deck/ko/07.webp)](docs/penguin-coach-deck/ko/07.webp)
+
+[![8. 가격과 무게](docs/penguin-coach-deck/ko/08.webp)](docs/penguin-coach-deck/ko/08.webp)
+
+[![9. 하드웨어 사양](docs/penguin-coach-deck/ko/09.webp)](docs/penguin-coach-deck/ko/09.webp)
+
+[![10. 스플릿 컴퓨팅](docs/penguin-coach-deck/ko/10.webp)](docs/penguin-coach-deck/ko/10.webp)
+
+[![11. 발열과 배터리](docs/penguin-coach-deck/ko/11.webp)](docs/penguin-coach-deck/ko/11.webp)
+
+[![12. 삼성과 메타의 발열 설계 비교](docs/penguin-coach-deck/ko/12.webp)](docs/penguin-coach-deck/ko/12.webp)
+
+[![13. 안경과 스마트폰의 역할](docs/penguin-coach-deck/ko/13.webp)](docs/penguin-coach-deck/ko/13.webp)
+
+</details>
 
 ## Personal Research RAG Assistant
 
