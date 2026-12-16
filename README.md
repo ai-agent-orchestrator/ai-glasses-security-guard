@@ -1,3 +1,5 @@
+**W610 AI 안경 검수 체크리스트** · [한글](docs/w610-inspection-checklist.md) · [English](docs/w610-inspection-checklist.en.md)
+
 # Meet Your 24/7 AI Agent
 
 ### Friend + Secretary + Everything
